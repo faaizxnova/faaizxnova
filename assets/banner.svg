@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Mohamed Faaiz — Systems and Security Engineer</title>
+<desc id="desc">An animated dark terminal-inspired banner showing a systems pipeline from source code through memory, kernel interfaces and security analysis.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090d1b"/><stop offset=".55" stop-color="#151638"/><stop offset="1" stop-color="#211747"/></linearGradient>
+  <radialGradient id="glow" cx="80%" cy="30%" r="65%"><stop stop-color="#8b5cf6" stop-opacity=".28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="name" x1="0" x2="1"><stop stop-color="#67e8f9"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c4b5fd" stroke-opacity=".07"/></pattern>
+  <filter id="glowfx" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1200" height="390" rx="22"/></clipPath>
+</defs>
+<style>
+  .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+  .sans{font-family:Inter,Segoe UI,Arial,sans-serif}
+  .fade{animation:fade 1.2s ease both}
+  .fade2{animation:fade 1.2s .25s ease both}
+  .cursor{animation:blink 1s steps(2,start) infinite}
+  .pulse{animation:pulse 2.4s ease-in-out infinite}
+  .packet{animation:travel 5.5s linear infinite}
+  .scan{animation:rotate 7s linear infinite;transform-origin:1000px 190px}
+  .node{animation:node 3.2s ease-in-out infinite}
+  .n2{animation-delay:.7s}.n3{animation-delay:1.4s}.n4{animation-delay:2.1s}
+  @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{50%{opacity:.25}}
+  @keyframes travel{0%{transform:translateX(0);opacity:0}8%{opacity:1}85%{transform:translateX(440px);opacity:1}100%{transform:translateX(440px);opacity:0}}
+  @keyframes rotate{to{transform:rotate(360deg)}}
+  @keyframes node{50%{opacity:.3;filter:none}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="390" fill="url(#bg)"/><rect width="1200" height="390" fill="url(#grid)"/><rect width="1200" height="390" fill="url(#glow)"/>
+<g opacity=".35" fill="none" stroke="#8b5cf6"><path d="M770 45l25 14v29l-25 14-25-14V59z"/><path d="M824 76l25 14v29l-25 14-25-14V90z"/><path d="M770 107l25 14v29l-25 14-25-14v-29z"/></g>
+<circle cx="38" cy="34" r="6" fill="#fb7185"/><circle cx="59" cy="34" r="6" fill="#fbbf24"/><circle cx="80" cy="34" r="6" fill="#34d399"/>
+<text x="105" y="39" class="mono" font-size="14" fill="#64748b">faaiz@fedora:~/engineering</text>
+<text x="1140" y="39" text-anchor="end" class="mono" font-size="13" fill="#64748b">profile.status = <tspan fill="#34d399">learning</tspan></text>
+<g class="fade">
+<text x="58" y="132" class="sans" font-size="67" font-weight="800" letter-spacing="-2" fill="url(#name)">Mohamed Faaiz</text>
+<rect x="61" y="151" width="190" height="4" rx="2" fill="#22d3ee"/>
+</g>
+<g class="fade2 mono">
+<text x="60" y="198" font-size="18" fill="#64748b"><tspan fill="#34d399">$</tspan> whoami</text>
+<text x="60" y="235" font-size="25" fill="#e2e8f0"><tspan fill="#a78bfa">&gt;</tspan> Systems &amp; Security Engineer<tspan class="cursor" fill="#22d3ee"> ▌</tspan></text>
+<text x="60" y="271" font-size="16" fill="#94a3b8">C / C++ · Linux internals · Cybersecurity · Reverse engineering</text>
+</g>
+<!-- systems pipeline -->
+<g class="mono">
+<text x="60" y="321" font-size="12" letter-spacing="2" fill="#64748b">FROM SOURCE TO SYSTEM</text>
+<path d="M70 350H690" stroke="#34345e" stroke-width="2"/>
+<g fill="#171a38" stroke="#8b5cf6" stroke-width="2">
+<circle cx="70" cy="350" r="8"/><circle cx="225" cy="350" r="8"/><circle cx="380" cy="350" r="8"/><circle cx="535" cy="350" r="8"/><circle cx="690" cy="350" r="8"/>
+</g>
+<g font-size="12" fill="#a5b4fc" text-anchor="middle"><text x="70" y="375">CODE</text><text x="225" y="375">MEMORY</text><text x="380" y="375">KERNEL</text><text x="535" y="375">NETWORK</text><text x="690" y="375">DEFENSE</text></g>
+<circle class="packet" cx="70" cy="350" r="5" fill="#67e8f9" filter="url(#glowfx)"/>
+</g>
+<!-- radar / binary analysis motif -->
+<g>
+<circle cx="1000" cy="190" r="112" fill="#10132a" fill-opacity=".4" stroke="#56518b" stroke-opacity=".7"/>
+<circle cx="1000" cy="190" r="82" fill="none" stroke="#56518b" stroke-opacity=".55"/>
+<circle cx="1000" cy="190" r="48" fill="none" stroke="#56518b" stroke-opacity=".45"/>
+<path d="M888 190H1112M1000 78V302" stroke="#56518b" stroke-opacity=".35"/>
+<path class="scan" d="M1000 190L1112 190A112 112 0 0 0 1035 82Z" fill="#22d3ee" fill-opacity=".13"/>
+<path class="scan" d="M1000 190L1112 190" stroke="#22d3ee" stroke-width="2" filter="url(#glowfx)"/>
+<g fill="#22d3ee" filter="url(#glowfx)"><circle class="node" cx="1040" cy="136" r="4"/><circle class="node n2" cx="950" cy="223" r="4"/><circle class="node n3" cx="1068" cy="226" r="4"/><circle class="node n4" cx="1014" cy="103" r="4"/></g>
+<text x="1000" y="326" text-anchor="middle" class="mono" font-size="12" letter-spacing="3" fill="#8b8ab8">INSPECT · UNDERSTAND · SECURE</text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="388.5" rx="21" fill="none" stroke="#8b5cf6" stroke-opacity=".28"/>
+</g></svg>

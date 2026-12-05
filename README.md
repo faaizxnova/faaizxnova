@@ -1,372 +1,174 @@
 <div align="center">
 
-<!-- ============================================================
-     HERO BANNER
-     Replace the typing SVG text/colors below if you want different
-     phrases or a different color palette (hex codes in the URL).
-     ============================================================ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1021,50:302b63,100:1e1b4b&height=220&section=header&text=MOHAMED%20FAAIZ&fontSize=46&fontColor=e2e8f0&fontAlignY=38&desc=Systems%20Programming%20%7C%20Cybersecurity%20%7C%20Reverse%20Engineering&descSize=17&descAlignY=58" width="100%" alt="Mohamed Faaiz — Systems Programming | Cybersecurity | Reverse Engineering"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=MOHAMED%20FAAIZ&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Reverse%20Engineer%20%7C%20Cybersecurity%20Researcher&descAlignY=58&descSize=18" width="100%"/>
-
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=80&lines=Where+Others+See+Executables%2C+I+See+Architecture.;Breaking+Binaries.+Building+Defenses.;C+%2F+C%2B%2B+%2F+Python+%2F+Rust+%2F+x86+Assembly" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- Replace href targets below with your real links as they go live -->
-<a href="https://www.linkedin.com/in/faaizxnova/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:faaizxnova@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/faaizxnova"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<!-- <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a> -->
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=faaizxnova&style=for-the-badge&color=00F5D4&label=PROFILE+VIEWS"/>
+**Understanding software at the level where it actually runs.**
 
 </div>
 
-<br/>
+## About
 
-<!-- ============================================================
-     ABOUT ME
-     ============================================================ -->
+I'm an engineer building depth in systems programming and cybersecurity. I like working close to the machine, where memory, system interfaces, packets and instructions are visible, and turning that understanding into tools that make systems easier to inspect and harder to break.
 
-## 🧠 About Me
-
-```yaml
-whoami: Mohamed Faaiz
-role: Cybersecurity Researcher & Reverse Engineer
-focus: [Malware Analysis, Cryptography, Network Security, Exploit Dev]
-philosophy: "A compiled binary is just an unread story."
+```text
+focus      systems programming · cybersecurity · reverse engineering
+studying   Linux internals · memory management · networking · x86 assembly
+building   system information tool (C11) · SonarSense · BioPot-AI
 ```
 
-I disassemble software down to its raw logic and rebuild that understanding into **defensive tooling** — firewalls, intrusion detection systems, and cryptographic primitives designed from first principles rather than off-the-shelf libraries.
+**How I approach engineering**
 
-- 🔍 **What I build** — security tooling that sits at the intersection of low-level systems programming and applied machine learning: web application firewalls, intrusion detection engines, and cipher-identification models.
-- 🔐 **What drives me** — cryptography that isn't just "implemented" but *designed*. My ongoing cipher project encodes data using an inverse-matrix transformation layered with SHA-256, built from scratch rather than wrapped around a library.
-- 🎯 **Current mission** — going deep on networking internals, reverse engineering, and offensive security (pentesting) to think like an attacker so I can build like a defender.
-- 🛠️ **Daily toolkit** — x86 Assembly and C/C++ for low-level work, Python and Rust for tooling, and a disassembler that's basically a second monitor.
+- Read the machine before abstracting it: learn what the OS, CPU and network actually do.
+- Build from first principles to learn; rely on vetted libraries when it matters, especially in cryptography.
+- Think like an attacker so the defense is built on real threat models.
 
-<br/>
+> *"A compiled binary is just an unread story."*
 
-<!-- ============================================================
-     TECH STACK
-     ============================================================ -->
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Core Languages**
-
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-<img src="https://img.shields.io/badge/x86_Assembly-4B0082?style=for-the-badge&logo=assemblyscript&logoColor=white"/>
-
-**Frontend**
-
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-**Backend**
-
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
-**Databases**
-
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-
-**AI / ML**
-
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-**Reverse Engineering & Security**
-
-<img src="https://img.shields.io/badge/Ghidra-3D3D3D?style=for-the-badge&logo=nsa&logoColor=white"/>
-<img src="https://img.shields.io/badge/IDA_Pro-0F0F0F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
-
-**Tools & OS**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-
-</div>
-
-<br/>
-
-<!-- ============================================================
-     FEATURED PROJECTS
-     ============================================================ -->
-
-## 🚀 Featured Projects
+## Technical Interests
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔐 Matrix Cipher Engine
-**A cryptographic algorithm built from scratch — not wrapped around a library.**
-
-Combines an inverse-matrix transformation with SHA-256 hashing to produce a custom encryption scheme, paired with a simple frontend and a Flask backend.
-
-`Python` `Flask` `SHA-256` `Linear Algebra`
-
-<!-- Not pushed yet — replace once repository is live -->
-**Repo:** _Coming soon — not yet pushed_
-**Live Demo:** _Coming soon_
+**Systems**
+- Linux internals (`/proc`, `/sys`)
+- C/C++ and memory management
+- Modular program architecture
+- Networking fundamentals
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🛡️ Web Application Firewall
-**Real-time detection and blocking of malicious HTTP requests.**
-
-A WAF that inspects incoming traffic and filters malicious request patterns before they ever reach the application layer.
-
-`Vite` `Django` `SQLite`
-
-**Repo:** [faaizxnova/Web_Application_Firewall](https://github.com/faaizxnova/Web_Application_Firewall)
-**Live Demo:** _Add deployment link here_
+**Security**
+- Network and intrusion detection
+- Web application defense
+- Cryptography: study and design
+- Offensive security fundamentals
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚨 Intrusion Management System
-**Analyzes and flags unauthorized access attempts using ML.**
-
-Monitors traffic and system behavior to detect intrusion patterns, using a machine learning layer for anomaly detection on top of a fast API backend.
-
-`Vite` `FastAPI` `Machine Learning`
-
-**Repo:** [faaizxnova/Intrusion](https://github.com/faaizxnova/Intrusion)
-**Live Demo:** _Add deployment link here_
+**Reverse Engineering**
+- x86 assembly (NASM)
+- Reading disassembly
+- Malware analysis (study stage)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🧩 Cipher Finder
-**Predicts which cryptographic algorithm produced a given ciphertext.**
-
-Uses a heavier ML pipeline to classify ciphertext samples and identify the likely algorithm behind them.
-
-`Vite` `FastAPI` `Machine Learning`
-
-**Repo:** 🔒 Private
-**Live Demo:** _Private project — demo on request_
+**Applied ML**
+- PyTorch model development
+- Inference optimization (ONNX, TensorRT)
+- Anomaly detection and classification for security
 
 </td>
 </tr>
 </table>
 
-<br/>
+## Technology Stack
 
-<!-- ============================================================
-     GITHUB ANALYTICS
-     ============================================================ -->
+Grouped by how I actually use each tool:
+![Primary](https://img.shields.io/badge/Primary-6d28d9?style=flat-square) ![Working](https://img.shields.io/badge/Working%20knowledge-4f46e5?style=flat-square) ![Familiar](https://img.shields.io/badge/Familiar-475569?style=flat-square) ![Learning](https://img.shields.io/badge/Learning-0891b2?style=flat-square)
 
-## 📊 GitHub Analytics
+**Languages**<br/>
+![C](https://img.shields.io/badge/C-6d28d9?style=flat-square) ![C++](https://img.shields.io/badge/C++-6d28d9?style=flat-square) ![Python](https://img.shields.io/badge/Python-6d28d9?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4f46e5?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-4f46e5?style=flat-square) ![x86 Assembly (NASM)](https://img.shields.io/badge/x86%20Assembly%20(NASM)-4f46e5?style=flat-square) ![Perl](https://img.shields.io/badge/Perl%20(basic)-475569?style=flat-square) ![Rust](https://img.shields.io/badge/Rust-0891b2?style=flat-square)
+
+**Systems and tooling**<br/>
+![Linux](https://img.shields.io/badge/Linux-6d28d9?style=flat-square) ![Git](https://img.shields.io/badge/Git-6d28d9?style=flat-square)
+
+**Web and data**<br/>
+![Flask](https://img.shields.io/badge/Flask-4f46e5?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-4f46e5?style=flat-square) ![HTML/CSS](https://img.shields.io/badge/HTML%20%2F%20CSS-4f46e5?style=flat-square) ![React](https://img.shields.io/badge/React%20(basics)-475569?style=flat-square)
+
+**Machine learning**<br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-4f46e5?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-4f46e5?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-4f46e5?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-4f46e5?style=flat-square) ![ONNX](https://img.shields.io/badge/ONNX-0891b2?style=flat-square) ![TensorRT](https://img.shields.io/badge/TensorRT-0891b2?style=flat-square)
+
+## Featured Projects
+
+### Systems and Applied ML
+
+#### Linux System Information Tool
+![Status](https://img.shields.io/badge/status-in%20development-0891b2?style=flat-square)
+
+A modular system information tool written in C11 that collects data from the Linux `/proc` and `/sys` interfaces. Implementation is ongoing.
+
+**Stack:** `C11` · `Linux` · `/proc` · `/sys`
+
+#### SonarSense
+![Status](https://img.shields.io/badge/status-in%20progress-0891b2?style=flat-square)
+
+Detection and segmentation of marine debris in side-scan sonar imagery. Models are built with PyTorch, using ONNX and TensorRT for optimized inference, with the NVIDIA Jetson Orin Nano as the deployment target.
+
+**Stack:** `PyTorch` · `ONNX` · `TensorRT` · `Jetson Orin Nano`
+
+#### BioPot-AI
+![Status](https://img.shields.io/badge/status-concept%20%2F%20architecture-475569?style=flat-square)
+
+An IoT and machine-learning system architecture for a weed-to-pot concept, currently at the design stage.
+
+**Stack:** `IoT` · `Machine Learning`
+
+### Security Projects
+
+#### Web Application Firewall
+![Status](https://img.shields.io/badge/status-public%20repository-6d28d9?style=flat-square)
+
+A web application firewall that inspects incoming HTTP requests and filters malicious patterns before they reach the application.
+
+**Stack:** `Vite` · `Django` · `SQLite`<br/>
+**Repository:** [faaizxnova/Web_Application_Firewall](https://github.com/faaizxnova/Web_Application_Firewall)
+
+#### Intrusion Management System
+![Status](https://img.shields.io/badge/status-public%20repository-6d28d9?style=flat-square)
+
+Monitors traffic and system behavior to flag unauthorized access attempts, with a machine-learning layer for anomaly detection.
+
+**Stack:** `Vite` · `FastAPI` · `Machine Learning`<br/>
+**Repository:** [faaizxnova/Intrusion](https://github.com/faaizxnova/Intrusion)
+
+#### Matrix Cipher Engine
+![Status](https://img.shields.io/badge/status-not%20yet%20published-475569?style=flat-square)
+
+A custom encryption scheme that combines an inverse-matrix transformation with SHA-256, with a Flask backend and a simple frontend. Built as a learning exercise in cipher design, not as a replacement for vetted cryptography.
+
+**Stack:** `Python` · `Flask` · `SHA-256` · `Linear Algebra`
+
+#### Cipher Finder
+![Status](https://img.shields.io/badge/status-private-475569?style=flat-square)
+
+A machine-learning classifier that predicts which cryptographic algorithm likely produced a given ciphertext sample. The repository is private; a demo is available on request.
+
+**Stack:** `Vite` · `FastAPI` · `Machine Learning`
+
+## Currently Learning
+
+- Linux internals and memory management in C
+- Networking internals and packet-level analysis
+- Reverse engineering with x86 assembly and disassembly
+- Malware analysis through published write-ups
+- Rust (early stage)
+- Cryptographic design beyond the inverse-matrix + SHA-256 model
+
+## GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=faaizxnova&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=faaizxnova&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=faaizxnova&show_icons=true&hide_border=false&title_color=a78bfa&text_color=c9d1d9&icon_color=22d3ee&bg_color=0d1021&border_color=302b63" width="49%" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faaizxnova&layout=compact&langs_count=6&title_color=a78bfa&text_color=c9d1d9&bg_color=0d1021&border_color=302b63" width="49%" alt="Top languages"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faaizxnova&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%"/>
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/wakatime?username=faaizxnova&theme=tokyonight&hide_border=true&layout=compact" width="49%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=faaizxnova&theme=tokyo-night&hide_border=true&area=true" width="98%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=faaizxnova&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8"/>
+<img src="https://streak-stats.demolab.com?user=faaizxnova&background=0d1021&border=302b63&stroke=302b63&ring=22d3ee&fire=a78bfa&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e" width="70%" alt="Contribution streak"/>
 
 </div>
 
-<br/>
-
-<!-- ============================================================
-     CURRENT FOCUS
-     ============================================================ -->
-
-## 🎯 Current Focus
-
-```
-🌱 Learning     → Advanced networking internals, exploit development, penetration testing
-🚀 Building     → Cipher Finder ML pipeline, Intrusion Management System v2
-📖 Reading      → Malware analysis write-ups, RE case studies, CTF walkthroughs
-🎯 2026 Goal    → Deepen offensive security skillset (pentesting certifications + bug bounty reps)
-🔭 Exploring    → Custom cryptographic scheme design beyond the inverse-matrix + SHA-256 model
-```
-
-<br/>
-
-<!-- ============================================================
-     OPEN SOURCE
-     ============================================================ -->
-
-## 🌐 Open Source & Community
+## Connect
 
 <div align="center">
 
-| Area | Status |
-|---|---|
-| 🏗️ Personal Security Projects | WAF · Intrusion Detection · Cipher Tooling |
-| 🤝 Open Source Contributions | _Add project names here as they happen_ |
-| 🏛️ Organizations | _Add org membership here_ |
-| 🏆 Hackathons / CTFs | _Add events participated in here_ |
-| 🧑‍🏫 Mentoring | _Add mentee/community work here_ |
+<a href="https://www.linkedin.com/in/faaizxnova/"><img src="https://img.shields.io/badge/LinkedIn-302b63?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:faaizxnova@gmail.com"><img src="https://img.shields.io/badge/Email-302b63?style=for-the-badge" alt="Email"/></a>
+<a href="https://github.com/faaizxnova"><img src="https://img.shields.io/badge/GitHub-302b63?style=for-the-badge" alt="GitHub"/></a>
 
-</div>
-
-<br/>
-
-<!-- ============================================================
-     EXPERIENCE TIMELINE
-     ============================================================ -->
-
-## 🧭 Experience Timeline
-
-```
-2026 ─● Deep-diving into reverse engineering, networking & pentesting
-      │
-      ● Built Intrusion Management System (Vite + FastAPI + ML)
-      │
-      ● Built Web Application Firewall (Vite + Django + SQLite)
-      │
-      ● Designed a custom cryptographic algorithm (inverse-matrix + SHA-256)
-      │
-2025 ─● Started building security-focused full-stack projects
-```
-
-<!-- Add companies, internships, or CTF placements here as they happen -->
-
-<br/>
-
-<!-- ============================================================
-     CERTIFICATIONS
-     ============================================================ -->
-
-## 📜 Certifications
-
-<div align="center">
-
-<!-- Add real certification badges as you earn them, e.g.: -->
-<!-- <img src="https://img.shields.io/badge/OSCP-000000?style=for-the-badge&logo=offensive-security&logoColor=white"/> -->
-<!-- <img src="https://img.shields.io/badge/CEH-FF0000?style=for-the-badge"/> -->
-
-_Certifications in progress — badges will appear here once earned._
-
-</div>
-
-<br/>
-
-<!-- ============================================================
-     BLOG
-     ============================================================ -->
-
-## ✍️ Blog
-
-<!-- Once you have a blog/Medium/Hashnode, this section can auto-update via GitHub Actions -->
-
-> 📝 Blog coming soon — writeups on reverse engineering, cryptography design, and CTF challenges will land here.
-
-<br/>
-
-<!-- ============================================================
-     DEV QUOTE
-     ============================================================ -->
-
-<div align="center">
-
-### 💭
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-
-</div>
-
-<br/>
-
-<!-- ============================================================
-     FUN FACTS
-     ============================================================ -->
-
-## ⚡ Fun Facts
-
-- 🧮 Designed a cryptographic cipher using **inverse matrices** — because linear algebra deserves a place in security.
-- 🩻 Would rather read a disassembly listing than a changelog.
-- 🕵️ Built a model whose entire job is to guess *how* something was encrypted.
-- 🧱 Believes the best firewall is one that understands the attacker's intent, not just their IP.
-- ⌨️ x86 Assembly is the closest thing to a conversation with the CPU itself.
-
-<br/>
-
-<!-- ============================================================
-     CONNECT
-     ============================================================ -->
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/faaizxnova/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:faaizxnova@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/faaizxnova"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<!-- Add once created -->
-<!-- <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a> -->
-<!-- <a href="#"><img src="https://img.shields.io/badge/Twitter/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a> -->
-<!-- <a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a> -->
-
-</div>
-
-<br/>
-
-<!-- ============================================================
-     SUPPORT
-     ============================================================ -->
-
-## ☕ Support My Work
-
-<div align="center">
-
-<!-- Replace with your real sponsor/coffee links once set up -->
-<a href="#"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
-<!-- ============================================================
-     FOOTER
-     ============================================================ -->
-
-<div align="center">
-
-### Thanks for stopping by — now go read some disassembly. 🧩
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
-
-**Made with ❤️ and a little too much reverse engineering by [Mohamed Faaiz](https://github.com/faaizxnova)**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:302b63,100:0d1021&height=100&section=footer" width="100%" alt=""/>
 
 </div>

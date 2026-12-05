@@ -1,174 +1,299 @@
-<div align="center">
+::: {align="center"}
+`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1021,45:1e1b4b,100:302b63&height=230&section=header&text=MOHAMED%20FAAIZ&fontSize=48&fontColor=e2e8f0&fontAlignY=36&desc=SYSTEMS%20%26%20SECURITY%20ENGINEER&descSize=18&descColor=c4b5fd&descAlignY=57" width="100%" alt="Mohamed Faaiz — Systems and Security Engineer"/>`{=html}
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1021,50:302b63,100:1e1b4b&height=220&section=header&text=MOHAMED%20FAAIZ&fontSize=46&fontColor=e2e8f0&fontAlignY=38&desc=Systems%20Programming%20%7C%20Cybersecurity%20%7C%20Reverse%20Engineering&descSize=17&descAlignY=58" width="100%" alt="Mohamed Faaiz — Systems Programming | Cybersecurity | Reverse Engineering"/>
+### Systems Programming · Cybersecurity · Reverse Engineering
 
-**Understanding software at the level where it actually runs.**
+**Understanding systems beneath their abstractions.**
 
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-faaizxnova-302b63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faaizxnova)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-302b63?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faaizxnova/)
+[![Email](https://img.shields.io/badge/Email-Contact-302b63?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faaizxnova@gmail.com)
+:::
+
+------------------------------------------------------------------------
 
 ## About
 
-I'm an engineer building depth in systems programming and cybersecurity. I like working close to the machine, where memory, system interfaces, packets and instructions are visible, and turning that understanding into tools that make systems easier to inspect and harder to break.
+I'm a computer science student building a strong foundation in **systems
+programming and security engineering**. I'm interested in what happens
+beneath application-level abstractions: how operating systems expose
+resources, how programs use memory, how instructions execute, and how
+data moves across networks.
 
-```text
-focus      systems programming · cybersecurity · reverse engineering
-studying   Linux internals · memory management · networking · x86 assembly
-building   system information tool (C11) · SonarSense · BioPot-AI
+I learn by investigating those mechanisms and turning that understanding
+into practical tools. My interests connect low-level computing with
+defensive security, reverse engineering, and selected applied
+machine-learning projects.
+
+> **Engineering principle:** Read the machine before abstracting it.
+
+``` text
+FOCUS       Systems programming · Security engineering · Reverse engineering
+STUDYING    Linux internals · Memory management · Networking · x86 assembly
+BUILDING    Linux system information tool · SonarSense · BioPot-AI
 ```
 
-**How I approach engineering**
+## Engineering Focus
 
-- Read the machine before abstracting it: learn what the OS, CPU and network actually do.
-- Build from first principles to learn; rely on vetted libraries when it matters, especially in cryptography.
-- Think like an attacker so the defense is built on real threat models.
-
-> *"A compiled binary is just an unread story."*
-
-## Technical Interests
-
+```{=html}
 <table>
+```
+```{=html}
 <tr>
+```
+```{=html}
 <td width="50%" valign="top">
+```
+### Systems Programming
 
-**Systems**
-- Linux internals (`/proc`, `/sys`)
-- C/C++ and memory management
-- Modular program architecture
-- Networking fundamentals
+-   C and C++
 
-</td>
-<td width="50%" valign="top">
+-   Linux `/proc` and `/sys` interfaces
 
-**Security**
-- Network and intrusion detection
-- Web application defense
-- Cryptography: study and design
-- Offensive security fundamentals
+-   Memory management and resource handling
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+-   Modular program architecture
 
-**Reverse Engineering**
-- x86 assembly (NASM)
-- Reading disassembly
-- Malware analysis (study stage)
+-   Operating-system and CPU fundamentals
 
-</td>
-<td width="50%" valign="top">
+    ```{=html}
+    </td>
+    ```
+    ```{=html}
+    <td width="50%" valign="top">
+    ```
 
-**Applied ML**
-- PyTorch model development
-- Inference optimization (ONNX, TensorRT)
-- Anomaly detection and classification for security
+### Security Engineering
 
-</td>
-</tr>
-</table>
+-   Network and web application security
+
+-   Intrusion detection concepts
+
+-   Defensive security tooling
+
+-   Cryptography fundamentals
+
+-   Offensive security foundations
+
+    ```{=html}
+    </td>
+    ```
+    ```{=html}
+    </tr>
+    ```
+    ```{=html}
+    <tr>
+    ```
+    ```{=html}
+    <td width="50%" valign="top">
+    ```
+
+### Reverse Engineering
+
+-   x86 assembly with NASM
+
+-   Reading and understanding disassembly
+
+-   Binary and program-behaviour analysis
+
+-   Malware analysis concepts (currently studying)
+
+    ```{=html}
+    </td>
+    ```
+    ```{=html}
+    <td width="50%" valign="top">
+    ```
+
+### Applied Machine Learning
+
+-   PyTorch model development
+
+-   Computer vision
+
+-   Classification and anomaly detection
+
+-   ONNX and TensorRT inference workflows
+
+-   Edge-AI deployment considerations
+
+    ```{=html}
+    </td>
+    ```
+    ```{=html}
+    </tr>
+    ```
+    ```{=html}
+    </table>
+    ```
 
 ## Technology Stack
 
-Grouped by how I actually use each tool:
-![Primary](https://img.shields.io/badge/Primary-6d28d9?style=flat-square) ![Working](https://img.shields.io/badge/Working%20knowledge-4f46e5?style=flat-square) ![Familiar](https://img.shields.io/badge/Familiar-475569?style=flat-square) ![Learning](https://img.shields.io/badge/Learning-0891b2?style=flat-square)
+The labels below describe my current level of use, not formal
+certifications or mastery.
 
-**Languages**<br/>
-![C](https://img.shields.io/badge/C-6d28d9?style=flat-square) ![C++](https://img.shields.io/badge/C++-6d28d9?style=flat-square) ![Python](https://img.shields.io/badge/Python-6d28d9?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4f46e5?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-4f46e5?style=flat-square) ![x86 Assembly (NASM)](https://img.shields.io/badge/x86%20Assembly%20(NASM)-4f46e5?style=flat-square) ![Perl](https://img.shields.io/badge/Perl%20(basic)-475569?style=flat-square) ![Rust](https://img.shields.io/badge/Rust-0891b2?style=flat-square)
-
-**Systems and tooling**<br/>
-![Linux](https://img.shields.io/badge/Linux-6d28d9?style=flat-square) ![Git](https://img.shields.io/badge/Git-6d28d9?style=flat-square)
-
-**Web and data**<br/>
-![Flask](https://img.shields.io/badge/Flask-4f46e5?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-4f46e5?style=flat-square) ![HTML/CSS](https://img.shields.io/badge/HTML%20%2F%20CSS-4f46e5?style=flat-square) ![React](https://img.shields.io/badge/React%20(basics)-475569?style=flat-square)
-
-**Machine learning**<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-4f46e5?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-4f46e5?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-4f46e5?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-4f46e5?style=flat-square) ![ONNX](https://img.shields.io/badge/ONNX-0891b2?style=flat-square) ![TensorRT](https://img.shields.io/badge/TensorRT-0891b2?style=flat-square)
+  Area                     Technologies
+  ------------------------ ----------------------------------------------
+  **Core languages**       C · C++ · Python
+  **Working knowledge**    JavaScript · Bash · x86 Assembly / NASM
+  **Familiar**             Perl · HTML · CSS · React fundamentals
+  **Web and data**         Flask · SQLite
+  **Machine learning**     PyTorch · NumPy · Pandas · scikit-learn
+  **ML deployment**        ONNX · TensorRT
+  **Systems and tools**    Linux · Fedora · GCC · CMake · Git · VS Code
+  **Currently learning**   Rust
 
 ## Featured Projects
 
-### Systems and Applied ML
+Projects are grouped by engineering focus. Status labels distinguish
+ongoing work from publicly available repositories.
+
+### Systems and Edge AI
 
 #### Linux System Information Tool
-![Status](https://img.shields.io/badge/status-in%20development-0891b2?style=flat-square)
 
-A modular system information tool written in C11 that collects data from the Linux `/proc` and `/sys` interfaces. Implementation is ongoing.
+![In
+development](https://img.shields.io/badge/status-in%20development-0891b2?style=flat-square)
 
-**Stack:** `C11` · `Linux` · `/proc` · `/sys`
+A modular system information utility written in C11. It gathers
+information through Linux kernel-exposed interfaces, with an emphasis on
+careful parsing, error handling, resource management, and maintainable
+program structure.
+
+**Work in progress includes:** - CPU information from `/proc/cpuinfo` -
+Memory information from `/proc/meminfo` - Filesystem information using
+`/proc/mounts` and `statvfs()` - Block-device discovery and attributes
+through `/sys` - Planned processing and firmware information
+
+**Technologies:** `C11` · `Linux` · `/proc` · `/sys` · `GCC`
 
 #### SonarSense
-![Status](https://img.shields.io/badge/status-in%20progress-0891b2?style=flat-square)
 
-Detection and segmentation of marine debris in side-scan sonar imagery. Models are built with PyTorch, using ONNX and TensorRT for optimized inference, with the NVIDIA Jetson Orin Nano as the deployment target.
+![Research and
+development](https://img.shields.io/badge/status-research%20%26%20development-0891b2?style=flat-square)
 
-**Stack:** `PyTorch` · `ONNX` · `TensorRT` · `Jetson Orin Nano`
+A computer-vision project focused on detecting and segmenting marine
+debris and anomalies in side-scan sonar imagery. The project explores an
+offline inference pipeline for deployment on resource-constrained
+underwater systems.
+
+**Technical direction:** - Object detection and instance/semantic
+segmentation exploration - PyTorch model development - ONNX model
+export - TensorRT inference optimization, including INT8 exploration -
+NVIDIA Jetson Orin Nano as the target edge platform
+
+**Technologies:** `Python` · `PyTorch` · `ONNX` · `TensorRT` ·
+`Jetson Orin Nano`
 
 #### BioPot-AI
-![Status](https://img.shields.io/badge/status-concept%20%2F%20architecture-475569?style=flat-square)
 
-An IoT and machine-learning system architecture for a weed-to-pot concept, currently at the design stage.
+![Concept and
+architecture](https://img.shields.io/badge/status-concept%20%2F%20architecture-64748b?style=flat-square)
 
-**Stack:** `IoT` · `Machine Learning`
+An early-stage weed-to-pot concept combining an IoT monitoring
+architecture with machine-learning components. Current work is focused
+on defining the system architecture and evaluating the proposed hardware
+and software workflow.
 
-### Security Projects
+**Technologies:** `IoT` · `Embedded Systems` · `Machine Learning`
+
+### Security Engineering
 
 #### Web Application Firewall
-![Status](https://img.shields.io/badge/status-public%20repository-6d28d9?style=flat-square)
 
-A web application firewall that inspects incoming HTTP requests and filters malicious patterns before they reach the application.
+![Public
+repository](https://img.shields.io/badge/status-public%20repository-6d28d9?style=flat-square)
 
-**Stack:** `Vite` · `Django` · `SQLite`<br/>
-**Repository:** [faaizxnova/Web_Application_Firewall](https://github.com/faaizxnova/Web_Application_Firewall)
+A web application firewall project intended to inspect incoming HTTP
+requests and filter suspicious or malicious request patterns before they
+reach the application.
+
+**Technologies:** `Vite` · `Django` · `SQLite`\
+**Repository:**
+[faaizxnova/Web_Application_Firewall](https://github.com/faaizxnova/Web_Application_Firewall)
 
 #### Intrusion Management System
-![Status](https://img.shields.io/badge/status-public%20repository-6d28d9?style=flat-square)
 
-Monitors traffic and system behavior to flag unauthorized access attempts, with a machine-learning layer for anomaly detection.
+![Public
+repository](https://img.shields.io/badge/status-public%20repository-6d28d9?style=flat-square)
 
-**Stack:** `Vite` · `FastAPI` · `Machine Learning`<br/>
-**Repository:** [faaizxnova/Intrusion](https://github.com/faaizxnova/Intrusion)
+A security-oriented project for monitoring traffic and system behaviour
+to identify potentially unauthorized activity, with a machine-learning
+component for anomaly detection.
+
+**Technologies:** `Vite` · `FastAPI` · `Machine Learning`\
+**Repository:**
+[faaizxnova/Intrusion](https://github.com/faaizxnova/Intrusion)
 
 #### Matrix Cipher Engine
-![Status](https://img.shields.io/badge/status-not%20yet%20published-475569?style=flat-square)
 
-A custom encryption scheme that combines an inverse-matrix transformation with SHA-256, with a Flask backend and a simple frontend. Built as a learning exercise in cipher design, not as a replacement for vetted cryptography.
+![Not yet
+published](https://img.shields.io/badge/status-not%20yet%20published-64748b?style=flat-square)
 
-**Stack:** `Python` · `Flask` · `SHA-256` · `Linear Algebra`
+An experimental learning project exploring inverse-matrix
+transformations alongside SHA-256 hashing, with a Flask backend and a
+simple frontend. It is a study of mathematical transformations and
+cryptographic concepts---not a production-ready encryption system or a
+substitute for vetted cryptographic algorithms.
+
+**Technologies:** `Python` · `Flask` · `SHA-256` · `Linear Algebra`
 
 #### Cipher Finder
-![Status](https://img.shields.io/badge/status-private-475569?style=flat-square)
 
-A machine-learning classifier that predicts which cryptographic algorithm likely produced a given ciphertext sample. The repository is private; a demo is available on request.
+![Private
+project](https://img.shields.io/badge/status-private-64748b?style=flat-square)
 
-**Stack:** `Vite` · `FastAPI` · `Machine Learning`
+A machine-learning project exploring classification of ciphertext
+samples to predict the likely algorithm family that produced them. The
+repository is private.
+
+**Technologies:** `Vite` · `FastAPI` · `Machine Learning`
+
+## Development Environment
+
+My primary development environment is **Fedora Linux**. I use the Linux
+command line and native development toolchains for programming and
+systems exploration.
+
+  Component                  Environment
+  -------------------------- ------------------------
+  Operating system           Fedora Linux
+  Main languages             C · C++ · Python
+  Compiler and build tools   GCC · CMake
+  Editor                     Visual Studio Code
+  Version control            Git
+  Systems interfaces         Linux `/proc` · `/sys`
 
 ## Currently Learning
 
-- Linux internals and memory management in C
-- Networking internals and packet-level analysis
-- Reverse engineering with x86 assembly and disassembly
-- Malware analysis through published write-ups
-- Rust (early stage)
-- Cryptographic design beyond the inverse-matrix + SHA-256 model
+-   Linux internals and the interfaces exposed by the kernel
+-   Memory management and robust systems programming in C
+-   Networking fundamentals and packet-level analysis
+-   x86 assembly, disassembly, and reverse-engineering workflows
+-   Malware-analysis concepts through technical write-ups and safe study
+    material
+-   Rust fundamentals
 
-## GitHub Analytics
+## GitHub Activity
 
-<div align="center">
+::: {align="center"}
+`<img src="https://github-readme-stats.vercel.app/api?username=faaizxnova&show_icons=true&hide_border=true&title_color=a78bfa&text_color=cbd5e1&icon_color=22d3ee&bg_color=0d1021" width="49%" alt="GitHub statistics"/>`{=html}
+`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faaizxnova&layout=compact&langs_count=6&hide_border=true&title_color=a78bfa&text_color=cbd5e1&bg_color=0d1021" width="49%" alt="Most-used languages"/>`{=html}
+:::
 
-<img src="https://github-readme-stats.vercel.app/api?username=faaizxnova&show_icons=true&hide_border=false&title_color=a78bfa&text_color=c9d1d9&icon_color=22d3ee&bg_color=0d1021&border_color=302b63" width="49%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faaizxnova&layout=compact&langs_count=6&title_color=a78bfa&text_color=c9d1d9&bg_color=0d1021&border_color=302b63" width="49%" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=faaizxnova&background=0d1021&border=302b63&stroke=302b63&ring=22d3ee&fire=a78bfa&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e" width="70%" alt="Contribution streak"/>
-
-</div>
+`<sub>`{=html}Statistics are provided by a third-party service and may
+not always be available. Language distribution reflects repository
+contents, not necessarily proficiency.`</sub>`{=html}
 
 ## Connect
 
-<div align="center">
+I'm interested in learning from engineers working in systems
+programming, security, and low-level software.
 
-<a href="https://www.linkedin.com/in/faaizxnova/"><img src="https://img.shields.io/badge/LinkedIn-302b63?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:faaizxnova@gmail.com"><img src="https://img.shields.io/badge/Email-302b63?style=for-the-badge" alt="Email"/></a>
-<a href="https://github.com/faaizxnova"><img src="https://img.shields.io/badge/GitHub-302b63?style=for-the-badge" alt="GitHub"/></a>
+::: {align="center"}
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-302b63?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faaizxnova/)
+[![Email](https://img.shields.io/badge/Email-faaizxnova%40gmail.com-302b63?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faaizxnova@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-faaizxnova-302b63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faaizxnova)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:302b63,100:0d1021&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,55:1e1b4b,100:0d1021&height=110&section=footer" width="100%" alt=""/>`{=html}
+:::
